@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected work in nutrition, public health policy, health equity and research.">
+  <meta name="theme-color" content="#1b2940">
+  <title>Public Health Portfolio | Roxy Nazar</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-current="page"><span class="brand-mark" aria-hidden="true">RN</span><span>Roxy Nazar</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Projects</a>
+        <a href="experience.html">Education &amp; experience</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="home-hero" aria-labelledby="intro-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">Queen’s University <span aria-hidden="true">/</span> Master of Public Health</p>
+          <h1 id="intro-title">Roxy Nazar<span class="hero-period" aria-hidden="true">.</span></h1>
+          <p class="hero-line">Nutrition, prevention and health equity</p>
+          <p class="hero-intro">I’m an MPH student with a background in nutritional sciences and human biology. My work explores how evidence can inform public health programs and policy.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore projects</a>
+            <a class="button button-outline" href="experience.html">Education &amp; experience</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-panel"><span></span></div>
+          <div class="orbit orbit-main"></div>
+          <div class="orbit orbit-second"></div>
+          <div class="orbit orbit-third"></div>
+          <div class="orbit-marker"></div>
+          <div class="hero-initials">RN</div>
+          <div class="orbit-point"></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap work-section" id="work" aria-labelledby="work-heading" tabindex="-1">
+      <div class="section-header">
+        <h2 id="work-heading">Selected work</h2>
+        <p>Coursework and research from Queen’s University and the University of Toronto.</p>
+      </div>
+      <form id="filters" class="filters" aria-label="Filter projects" hidden>
+        <div class="filter-field">
+          <label for="theme">Theme</label>
+          <select id="theme" name="theme"><option value="">All themes</option><option value="Food policy">Food policy</option><option value="Health equity">Health equity</option><option value="Nutrition research">Nutrition research</option><option value="Food safety">Food safety</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="skill">Skill</label>
+          <select id="skill" name="skill"><option value="">All skills</option><option value="Data analysis in R">Data analysis in R</option><option value="Data visualization">Data visualization</option><option value="Equity assessment">Equity assessment</option><option value="Evidence synthesis">Evidence synthesis</option><option value="Health communication">Health communication</option><option value="Policy analysis">Policy analysis</option><option value="Program evaluation">Program evaluation</option><option value="Technical writing">Technical writing</option></select>
+        </div>
+        <button type="reset" class="reset">Clear filters</button>
+      </form>
+      <p id="project-count" class="project-count" role="status" aria-atomic="true" hidden></p>
+      <div id="no-projects" class="empty-state" hidden>
+        <h3>No matching projects</h3>
+        <p>Clear a filter to see more work.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card tone-wine" data-project
+            data-theme="Food policy" data-skills="Policy analysis|Evidence synthesis|Health communication">
+          <div class="card-band"><span>Food policy</span><span>MPH</span></div>
+          <div class="card-body">
+            <p class="artifact-type">Policy memo and infographic</p>
+            <h3><a data-project-link href="school-food-policy.html">Toronto’s school food expansion</a></h3>
+            <p class="card-summary">Two products for two audiences, examining how Toronto’s morning meal rollout can reach more students reliably.</p>
+            <ul class="tags" aria-label="Project skills"><li>Policy analysis</li><li>Evidence synthesis</li><li>Health communication</li></ul>
+          </div>
+        </article>
+        <article class="project-card tone-green" data-project
+            data-theme="Health equity" data-skills="Equity assessment|Evidence synthesis|Program evaluation">
+          <div class="card-band"><span>Health equity</span><span>MPH</span></div>
+          <div class="card-body">
+            <p class="artifact-type">Health equity impact assessment</p>
+            <h3><a data-project-link href="school-lunch-equity.html">Equity in universal school lunch</a></h3>
+            <p class="card-summary">An equity assessment of Toronto’s proposed lunch program, with attention to who might face barriers and how to respond.</p>
+            <ul class="tags" aria-label="Project skills"><li>Equity assessment</li><li>Evidence synthesis</li><li>Program evaluation</li></ul>
+          </div>
+        </article>
+        <article class="project-card tone-blue" data-project
+            data-theme="Nutrition research" data-skills="Data analysis in R|Data visualization">
+          <div class="card-band"><span>Nutrition research</span><span>Undergraduate</span></div>
+          <div class="card-body">
+            <p class="artifact-type">Undergraduate research project</p>
+            <h3><a data-project-link href="caffeine-and-kidney-health.html">Caffeine and kidney health</a></h3>
+            <p class="card-summary">An exploratory analysis of habitual caffeine intake and residual kidney function in maintenance hemodialysis.</p>
+            <ul class="tags" aria-label="Project skills"><li>Data analysis in R</li><li>Data visualization</li></ul>
+          </div>
+        </article>
+        <article class="project-card tone-gold" data-project
+            data-theme="Food safety" data-skills="Technical writing|Evidence synthesis">
+          <div class="card-band"><span>Food safety</span><span>Undergraduate</span></div>
+          <div class="card-body">
+            <p class="artifact-type">Standard operating procedures manual</p>
+            <h3><a data-project-link href="community-kitchen-food-safety.html">Food safety at The Stop</a></h3>
+            <p class="card-summary">Five standard operating procedures that translate food safety guidance into a working reference for a community kitchen.</p>
+            <ul class="tags" aria-label="Project skills"><li>Technical writing</li><li>Evidence synthesis</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-name">Roxy Nazar</span>
+      <span>Queen’s University · Master of Public Health</span>
+    </div>
+  </footer>
+</body>
+</html>
