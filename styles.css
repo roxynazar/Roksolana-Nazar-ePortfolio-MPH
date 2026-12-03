@@ -187,3 +187,46 @@ img { display: block; max-width: 100%; height: auto; }
 }
 
 .reading-section p + p { margin-top: .75rem; }
+
+.document-list { display: grid; gap: .65rem; }
+.document-card {
+  min-width: 0;
+  padding: .7rem .95rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.document-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: .95rem;
+}
+.document-card-heading h3 { font-size: 1rem; font-weight: 700; }
+.document-card-heading a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--tone-text);
+  font-size: .9rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.document-preview summary {
+  width: fit-content;
+  min-height: 44px;
+  padding-block: .55rem;
+  color: var(--tone-text);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.document-preview figure {
+  padding: .55rem;
+  margin: .25rem 0 .35rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+}
+.document-preview img { display: block; width: 100%; height: auto; background: var(--white); }
+.document-preview figcaption { margin: .4rem .2rem 0; color: var(--muted); font-size: .875rem; }
