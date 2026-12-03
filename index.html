@@ -3,20 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected work in nutrition, public health policy, health equity and research.">
+  <meta name="description" content="Meet Roksolana (Roxy) Nazar, a Queen’s University MPH student and varsity rower from Toronto, Ontario.">
   <meta name="theme-color" content="#1b2940">
   <title>Public Health Portfolio | Roksolana (Roxy) Nazar</title>
-  <link rel="stylesheet" href="styles.css?v=20261203-2">
-  <script src="portfolio.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261203-4">
+  <script>
+    if (window.location.hash === "#work") {
+      window.location.replace("projects.html" + window.location.search);
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="index.html" aria-current="page"><span class="brand-mark" aria-hidden="true">RN</span><span>Roxy Nazar</span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RN</span><span>Roxy Nazar</span></a>
       <nav aria-label="Main navigation">
-        <a href="about.html">About me</a>
-        <a href="index.html#work">Projects</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
         <a href="experience.html">Education &amp; experience</a>
       </nav>
     </div>
@@ -29,9 +33,9 @@
           <h1 id="intro-title">Roksolana Nazar<span class="hero-period" aria-hidden="true">.</span></h1>
           <p class="hero-line">Nutrition, prevention and health equity</p>
           <p class="hero-intro hero-greeting">Hello, my name is Roksolana (but you can call me Roxy) Nazar.</p>
-          <p class="hero-intro">I’m an MPH student with a background in nutritional sciences and human biology. My work explores how evidence can inform public health programs and policy.</p>
+          <p class="hero-intro">I’m a varsity rower from Toronto, Ontario, and an MPH student with a background in nutritional sciences and human biology. My work explores how evidence can inform public health programs and policy.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore projects</a>
+            <a class="button button-primary" id="work" href="projects.html">Explore projects</a>
             <a class="button button-outline" href="experience.html">Education &amp; experience</a>
           </div>
         </div>
@@ -40,79 +44,33 @@
         </figure>
       </div>
     </section>
-    <section class="wrap work-section" id="work" aria-labelledby="work-heading" tabindex="-1">
-      <div class="section-header">
-        <h2 id="work-heading">Selected work</h2>
-        <p>Coursework and research from Queen’s University and the University of Toronto.</p>
+    <section class="wrap detail-grid about-section" id="about" aria-labelledby="about-heading">
+      <div class="reading-column">
+        <div class="section-header"><h2 id="about-heading">About me</h2></div>
+        <section class="reading-section" aria-labelledby="nutrition-heading">
+          <h3 id="nutrition-heading">How I got into nutrition</h3>
+          <p>When I started in Life Sciences at the University of Toronto, I was looking for a field I could apply to everyday life. Growing up, I heard a lot of conflicting advice about food and health. I wanted to understand the evidence behind that advice and help people make sense of it.</p>
+          <p>That led me to study Nutritional Sciences and Human Biology. In my MPH, I’ve started to look at what it takes to put that evidence into practice. My work on Toronto’s school food program has me thinking about what schools need to offer meals that students can reliably access and want to eat.</p>
+        </section>
+
+        <section class="reading-section" aria-labelledby="rowing-heading">
+          <h3 id="rowing-heading">Rowing and health promotion</h3>
+          <p>Rowing is a big part of my life. I’ve competed with the University of Toronto Varsity Blues and Queen’s Gaels, and I love working toward a shared goal with a crew.</p>
+          <p>Rowing has also made me think about what helps people stay active, from having a supportive team to finding places where they feel welcome. I’m interested in how public health programs can make it easier for people to access nutritious food and find ways to be active that they enjoy.</p>
+        </section>
       </div>
-      <form id="filters" class="filters" aria-label="Filter projects" hidden>
-        <div class="filter-field">
-          <label for="theme">Theme</label>
-          <select id="theme" name="theme"><option value="">All themes</option><option value="Food policy">Food policy</option><option value="Health equity">Health equity</option><option value="Nutrition research">Nutrition research</option><option value="Food safety">Food safety</option><option value="Food security">Food security</option></select>
-        </div>
-        <div class="filter-field">
-          <label for="skill">Skill</label>
-          <select id="skill" name="skill"><option value="">All skills</option><option value="Community assessment">Community assessment</option><option value="Data analysis in R">Data analysis in R</option><option value="Data visualization">Data visualization</option><option value="Equity assessment">Equity assessment</option><option value="Evidence synthesis">Evidence synthesis</option><option value="Health communication">Health communication</option><option value="Policy analysis">Policy analysis</option><option value="Program evaluation">Program evaluation</option><option value="Technical writing">Technical writing</option></select>
-        </div>
-        <button type="reset" class="reset">Clear filters</button>
-      </form>
-      <p id="project-count" class="project-count" role="status" aria-atomic="true" hidden></p>
-      <div id="no-projects" class="empty-state" hidden>
-        <h3>No matching projects</h3>
-        <p>Clear a filter to see more work.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card tone-wine" data-project
-            data-theme="Food policy" data-skills="Policy analysis|Evidence synthesis|Health communication">
-          <div class="card-band"><span>Food policy</span><span>MPH</span></div>
-          <div class="card-body">
-            <p class="artifact-type">Policy memo and infographic</p>
-            <h3><a data-project-link href="school-food-policy.html">Toronto’s school food expansion</a></h3>
-            <p class="card-summary">Two products for two audiences, examining how Toronto’s morning meal rollout can reach more students reliably.</p>
-            <ul class="tags" aria-label="Project skills"><li>Policy analysis</li><li>Evidence synthesis</li><li>Health communication</li></ul>
-          </div>
-        </article>
-        <article class="project-card tone-green" data-project
-            data-theme="Health equity" data-skills="Equity assessment|Evidence synthesis|Program evaluation">
-          <div class="card-band"><span>Health equity</span><span>MPH</span></div>
-          <div class="card-body">
-            <p class="artifact-type">Health equity impact assessment</p>
-            <h3><a data-project-link href="school-lunch-equity.html">Equity in universal school lunch</a></h3>
-            <p class="card-summary">An equity assessment of Toronto’s proposed lunch program, with attention to who might face barriers and how to respond.</p>
-            <ul class="tags" aria-label="Project skills"><li>Equity assessment</li><li>Evidence synthesis</li><li>Program evaluation</li></ul>
-          </div>
-        </article>
-        <article class="project-card tone-blue" data-project
-            data-theme="Nutrition research" data-skills="Data analysis in R|Data visualization">
-          <div class="card-band"><span>Nutrition research</span><span>Undergraduate</span></div>
-          <div class="card-body">
-            <p class="artifact-type">Undergraduate research project</p>
-            <h3><a data-project-link href="caffeine-and-kidney-health.html">Caffeine and kidney health</a></h3>
-            <p class="card-summary">An exploratory analysis of habitual caffeine intake and residual kidney function in maintenance hemodialysis.</p>
-            <ul class="tags" aria-label="Project skills"><li>Data analysis in R</li><li>Data visualization</li></ul>
-          </div>
-        </article>
-        <article class="project-card tone-gold" data-project
-            data-theme="Food safety" data-skills="Technical writing|Evidence synthesis">
-          <div class="card-band"><span>Food safety</span><span>Undergraduate</span></div>
-          <div class="card-body">
-            <p class="artifact-type">Standard operating procedures manual</p>
-            <h3><a data-project-link href="community-kitchen-food-safety.html">Food safety at The Stop</a></h3>
-            <p class="card-summary">Four standard operating procedures that translate food safety guidance into a working reference for a community kitchen.</p>
-            <ul class="tags" aria-label="Project skills"><li>Technical writing</li><li>Evidence synthesis</li></ul>
-          </div>
-        </article>
-        <article class="project-card tone-green" data-project
-            data-theme="Food security" data-skills="Community assessment|Evidence synthesis|Health communication">
-          <div class="card-band"><span>Food security</span><span>Undergraduate</span></div>
-          <div class="card-body">
-            <p class="artifact-type">Group presentation</p>
-            <h3><a data-project-link href="yemen-nutrition-crisis.html">Food insecurity in Yemen</a></h3>
-            <p class="card-summary">A community nutrition assessment of how conflict, water scarcity and disruptions to food imports affect access to food in Yemen.</p>
-            <ul class="tags" aria-label="Project skills"><li>Community assessment</li><li>Evidence synthesis</li><li>Health communication</li></ul>
-          </div>
-        </article>
-      </div>
+
+      <aside class="detail-aside" aria-label="Public health interests">
+        <section class="project-facts" aria-labelledby="interests-heading">
+          <h2 id="interests-heading">Public health interests</h2>
+          <ul class="tags">
+            <li>Nutrition policy</li>
+            <li>Health promotion</li>
+            <li>Chronic disease prevention</li>
+            <li>Health equity</li>
+          </ul>
+        </section>
+      </aside>
     </section>
   </main>
   <footer class="page-footer">

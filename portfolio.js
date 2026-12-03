@@ -72,10 +72,9 @@ if (filters) {
 const backLink = document.querySelector("[data-back-projects]");
 if (backLink) {
   const query = new URLSearchParams(window.location.search);
-  const filtersToRestore = new URLSearchParams();
+  const destination = new URL(backLink.href);
   for (const key of ["theme", "skill"]) {
-    if (query.has(key)) filtersToRestore.set(key, query.get(key));
+    if (query.has(key)) destination.searchParams.set(key, query.get(key));
   }
-  const queryString = filtersToRestore.toString();
-  if (queryString) backLink.href = "index.html?" + queryString + "#work";
+  backLink.href = destination.href;
 }
