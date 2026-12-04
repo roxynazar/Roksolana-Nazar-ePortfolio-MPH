@@ -264,3 +264,40 @@ img { display: block; max-width: 100%; height: auto; }
 .competency-list dd { margin-top: .22rem; color: var(--muted); }
 .competency-source { margin-top: .65rem; font-size: .875rem; }
 .experience-competencies { margin-top: 1.6rem; }
+
+.about-photo-set {
+  margin-top: 1.05rem;
+}
+.about-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, .9rem);
+}
+.about-photo-set img, .about-photo-side img {
+  width: 100%;
+  border-radius: 8px;
+}
+.about-photo-set figcaption {
+  margin-top: .38rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+.about-photo-side {
+  max-width: 22rem;
+  margin: 1.15rem auto 0;
+}
+.school-link {
+  display: inline-block;
+  padding: .28rem .52rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--white);
+  text-decoration-thickness: 1px;
+  text-decoration-color: #60778f;
+}
+.school-link:hover {
+  border-color: #60778f;
+}
+@media (max-width: 23rem) {
+  .about-photo-pair { grid-template-columns: minmax(0, 1fr); }
+}
