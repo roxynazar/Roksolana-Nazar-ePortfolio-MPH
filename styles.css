@@ -273,7 +273,7 @@ img { display: block; max-width: 100%; height: auto; }
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(.5rem, 2vw, .9rem);
 }
-.about-photo-set img, .about-photo-side img {
+.about-photo-set img {
   width: 100%;
   border-radius: 8px;
 }
@@ -282,9 +282,8 @@ img { display: block; max-width: 100%; height: auto; }
   color: var(--muted);
   font-size: .875rem;
 }
-.about-photo-side {
+.about-photo-single {
   max-width: 22rem;
-  margin: 1.15rem auto 0;
 }
 .school-link {
   display: inline-block;
