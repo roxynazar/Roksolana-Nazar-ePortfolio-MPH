@@ -91,7 +91,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 .detail-hero { background: #f6f8fc; border-bottom: 2px solid var(--tone-line, #a5b6c9); }
 .detail-hero-inner { padding-block: 2.15rem 3.15rem; }
-.detail-hero h1 { font-size: clamp(2.75rem, 6.8vw, 5.25rem); max-width: 58rem; line-height: 1.01; margin-block: .6rem .85rem; }
+.detail-hero h1 { font-size: clamp(2.75rem, 6.8vw, 5.25rem); max-width: 58rem; line-height: 1.01; margin-block: .6rem .85rem; overflow-wrap: anywhere; }
 .detail-hero .eyebrow { color: var(--tone-text, #334b64); }
 .back-link { display: inline-flex; align-items: center; min-height: 44px; margin: -.55rem 0 .65rem; font-weight: 700; color: var(--tone-text); }
 .page-deck { max-width: 43rem; font-size: clamp(1.05rem, 2.2vw, 1.22rem); color: #344458; }
@@ -133,7 +133,7 @@ img { display: block; max-width: 100%; height: auto; }
   .hero-inner { grid-template-columns: minmax(0, 1.72fr) minmax(0, 1fr); min-height: 26rem; }
   .hero-copy { padding-block: 3rem; }
 }
-@media (max-width: 50rem) {
+@media (max-width: 55rem) {
   .topbar-inner { flex-wrap: wrap; gap: .1rem .9rem; padding-top: .7rem; }
   .topbar nav { width: 100%; justify-content: flex-start; flex-wrap: wrap; column-gap: .9rem; row-gap: 0; }
   .topbar nav a { font-size: .88rem; }
@@ -312,13 +312,13 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .experience-content > section { min-width: 0; margin: 0; }
 .experience-content [id] { scroll-margin-top: 1rem; }
-.experience-nav {
+.section-nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0 1.25rem;
   margin-top: .85rem;
 }
-.experience-nav a {
+.section-nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -326,6 +326,10 @@ img { display: block; max-width: 100%; height: auto; }
   font-weight: 650;
   font-size: .9rem;
 }
+.project-detail [id] { scroll-margin-top: 1rem; }
+.contact-details a { overflow-wrap: anywhere; }
+.website-preview-link { display: inline-flex; align-items: center; min-height: 44px; margin-inline: .2rem; text-decoration: underline; }
+
 .education-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));

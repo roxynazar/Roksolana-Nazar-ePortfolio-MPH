@@ -74,7 +74,9 @@ if (backLink) {
   const query = new URLSearchParams(window.location.search);
   const destination = new URL(backLink.href);
   for (const key of ["theme", "skill"]) {
-    if (query.has(key)) destination.searchParams.set(key, query.get(key));
+    const value = query.get(key);
+    if (value) destination.searchParams.set(key, value);
   }
+  if (destination.search) backLink.textContent = "Back to filtered projects";
   backLink.href = destination.href;
 }
