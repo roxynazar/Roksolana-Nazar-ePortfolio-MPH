@@ -288,18 +288,8 @@ img { display: block; max-width: 100%; height: auto; }
 .about-photo-single {
   max-width: 22rem;
 }
-.school-link {
-  display: inline-block;
-  padding: .28rem .52rem;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: var(--white);
-  text-decoration-thickness: 1px;
-  text-decoration-color: #60778f;
-}
-.school-link:hover {
-  border-color: #60778f;
-}
+.school-link { text-decoration-thickness: 1px; text-decoration-color: #60778f; }
+.school-link:hover { color: #344e6a; }
 @media (max-width: 23rem) {
   .about-photo-pair { grid-template-columns: minmax(0, 1fr); }
 }
@@ -341,6 +331,27 @@ img { display: block; max-width: 100%; height: auto; }
   border-radius: 8px;
   background: var(--white);
 }
+.education-card-heading {
+  display: flex;
+  align-items: center;
+  gap: .78rem;
+  margin-bottom: .55rem;
+}
+.education-card-heading > div { min-width: 0; }
+.education-mark {
+  display: grid;
+  flex: 0 0 3.1rem;
+  height: 3.4rem;
+  place-items: center;
+  padding-bottom: .15rem;
+  border: 1px solid #d8c9ad;
+  border-radius: 5px 5px 44% 44% / 5px 5px 22% 22%;
+  background: #f6f0e4;
+  color: var(--navy);
+  font-weight: 750;
+  font-size: .84rem;
+}
+.education-mark-undergraduate { background: #edf2f7; border-color: #c2d0df; }
 .experience-category + .experience-category { margin-top: 1.7rem; }
 .experience-category h3 {
   margin-top: .4rem;
