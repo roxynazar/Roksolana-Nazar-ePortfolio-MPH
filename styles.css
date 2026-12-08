@@ -125,6 +125,14 @@ img { display: block; max-width: 100%; height: auto; }
 .practice-panel { margin-top: 1.55rem; padding: 1rem 1.1rem; border-left: 3px solid #8ba1b7; background: #f1f5f9; border-radius: 0 6px 6px 0; }
 .practice-panel p + p { margin-top: .75rem; }
 
+.home-mission {
+  margin-top: clamp(1.5rem, 3.6vw, 2.8rem);
+  padding: clamp(1.2rem, 3vw, 2rem) clamp(1.15rem, 4vw, 2.55rem);
+  border-left-color: #a58654;
+  scroll-margin-top: 1rem;
+}
+.home-mission p { max-width: 74ch; }
+
 .page-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; background: #f2f5f9; }
 .footer-inner { min-height: 4.6rem; padding-block: .85rem; }
 .footer-name { font-weight: 740; color: var(--ink); }
