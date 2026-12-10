@@ -77,6 +77,6 @@ if (backLink) {
     const value = query.get(key);
     if (value) destination.searchParams.set(key, value);
   }
-  if (destination.search) backLink.textContent = "Back to filtered projects";
+  if (destination.search) backLink.textContent = "Back to Filtered Projects";
   backLink.href = destination.href;
 }

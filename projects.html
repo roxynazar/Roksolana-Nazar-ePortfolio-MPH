@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#1b2940">
   <title>Projects | Roxy Nazar</title>
   <link rel="stylesheet" href="styles.css?v=20261206-1">
-  <script src="portfolio.js?v=20261206-1" defer></script>
+  <script src="portfolio.js?v=20261210-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -17,8 +17,8 @@
       <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="projects.html" aria-current="page">Projects</a>
-        <a href="experience.html">Education and experience</a>
-        <a href="professional-development.html">Professional development</a>
+        <a href="experience.html">Education &amp; Experience</a>
+        <a href="professional-development.html">Professional Development</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
@@ -33,78 +33,78 @@
       <form id="filters" class="filters" aria-label="Filter projects" hidden>
         <div class="filter-field">
           <label for="theme">Theme</label>
-          <select id="theme" name="theme"><option value="">All themes</option><option value="Food policy">Food policy</option><option value="Health equity">Health equity</option><option value="Nutrition research">Nutrition research</option><option value="Food safety">Food safety</option><option value="Food security">Food security</option><option value="Student leadership">Student leadership</option></select>
+          <select id="theme" name="theme"><option value="">All Themes</option><option value="Food policy">Food Policy</option><option value="Health equity">Health Equity</option><option value="Nutrition research">Nutrition Research</option><option value="Food safety">Food Safety</option><option value="Food security">Food Security</option><option value="Student leadership">Student Leadership</option></select>
         </div>
         <div class="filter-field">
           <label for="skill">Skill</label>
-          <select id="skill" name="skill"><option value="">All skills</option><option value="Community assessment">Community assessment</option><option value="Data analysis in R">Data analysis in R</option><option value="Data visualization">Data visualization</option><option value="Equity assessment">Equity assessment</option><option value="Evidence synthesis">Evidence synthesis</option><option value="Health communication">Health communication</option><option value="Policy analysis">Policy analysis</option><option value="Program evaluation">Program evaluation</option><option value="Student communications">Student communications</option><option value="Technical writing">Technical writing</option><option value="Web design">Web design</option></select>
+          <select id="skill" name="skill"><option value="">All Skills</option><option value="Community assessment">Community Assessment</option><option value="Data analysis in R">Data Analysis in R</option><option value="Data visualization">Data Visualization</option><option value="Equity assessment">Equity Assessment</option><option value="Evidence synthesis">Evidence Synthesis</option><option value="Health communication">Health Communication</option><option value="Policy analysis">Policy Analysis</option><option value="Program evaluation">Program Evaluation</option><option value="Student communications">Student Communications</option><option value="Technical writing">Technical Writing</option><option value="Web design">Web Design</option></select>
         </div>
-        <button type="reset" class="reset">Clear filters</button>
+        <button type="reset" class="reset">Clear Filters</button>
       </form>
       <p id="project-count" class="project-count" role="status" aria-atomic="true" hidden></p>
       <div id="no-projects" class="empty-state" hidden>
-        <h2>No matching projects</h2>
+        <h2>No Matching Projects</h2>
         <p>Clear a filter to see more work.</p>
       </div>
       <div class="project-grid">
         <article class="project-card tone-wine" data-project
             data-theme="Food policy" data-skills="Policy analysis|Evidence synthesis|Health communication">
-          <div class="card-band"><span>Food policy</span><span>MPH</span></div>
+          <div class="card-band"><span>Food Policy</span><span>MPH</span></div>
           <div class="card-body">
-            <p class="artifact-type">Policy memo and infographic</p>
-            <h2><a data-project-link href="school-food-policy.html">Toronto’s school food expansion</a></h2>
+            <p class="artifact-type">Policy Memo and Infographic</p>
+            <h2><a data-project-link href="school-food-policy.html">Toronto’s School Food Expansion</a></h2>
             <p class="card-summary">A policy memo and infographic on how Toronto’s morning meal program can reach more students reliably.</p>
-            <ul class="tags" aria-label="Project skills"><li>Policy analysis</li><li>Evidence synthesis</li><li>Health communication</li></ul>
+            <ul class="tags" aria-label="Project skills"><li>Policy Analysis</li><li>Evidence Synthesis</li><li>Health Communication</li></ul>
           </div>
         </article>
         <article class="project-card tone-green" data-project
             data-theme="Health equity" data-skills="Equity assessment|Evidence synthesis|Program evaluation">
-          <div class="card-band"><span>Health equity</span><span>MPH</span></div>
+          <div class="card-band"><span>Health Equity</span><span>MPH</span></div>
           <div class="card-body">
-            <p class="artifact-type">Health equity impact assessment</p>
-            <h2><a data-project-link href="school-lunch-equity.html">Equity in universal school lunch</a></h2>
+            <p class="artifact-type">Health Equity Impact Assessment</p>
+            <h2><a data-project-link href="school-lunch-equity.html">Equity in Universal School Lunch</a></h2>
             <p class="card-summary">An assessment of who might face barriers to Toronto’s proposed school lunch program and how schools could address them.</p>
-            <ul class="tags" aria-label="Project skills"><li>Equity assessment</li><li>Evidence synthesis</li><li>Program evaluation</li></ul>
+            <ul class="tags" aria-label="Project skills"><li>Equity Assessment</li><li>Evidence Synthesis</li><li>Program Evaluation</li></ul>
           </div>
         </article>
         <article class="project-card tone-blue" data-project
             data-theme="Student leadership" data-skills="Web design|Student communications">
-          <div class="card-band"><span>Student leadership</span><span>MPH</span></div>
+          <div class="card-band"><span>Student Leadership</span><span>MPH</span></div>
           <div class="card-body">
-            <p class="artifact-type">Website and newsletter</p>
-            <h2><a data-project-link href="phssa-website.html">PHSSA website and newsletter</a></h2>
+            <p class="artifact-type">Website and Newsletter</p>
+            <h2><a data-project-link href="phssa-website.html">PHSSA Website and Newsletter</a></h2>
             <p class="card-summary">I helped design the student association’s website and created a newsletter for the Department of Public Health Sciences.</p>
-            <ul class="tags" aria-label="Project skills"><li>Web design</li><li>Student communications</li></ul>
+            <ul class="tags" aria-label="Project skills"><li>Web Design</li><li>Student Communications</li></ul>
           </div>
         </article>
         <article class="project-card tone-blue" data-project
             data-theme="Nutrition research" data-skills="Data analysis in R|Data visualization">
-          <div class="card-band"><span>Nutrition research</span><span>Undergraduate</span></div>
+          <div class="card-band"><span>Nutrition Research</span><span>Undergraduate</span></div>
           <div class="card-body">
-            <p class="artifact-type">Undergraduate research project</p>
-            <h2><a data-project-link href="caffeine-and-kidney-health.html">Caffeine and kidney health</a></h2>
+            <p class="artifact-type">Undergraduate Research Project</p>
+            <h2><a data-project-link href="caffeine-and-kidney-health.html">Caffeine and Kidney Health</a></h2>
             <p class="card-summary">An exploratory study of habitual caffeine intake and residual kidney function in people receiving maintenance hemodialysis.</p>
-            <ul class="tags" aria-label="Project skills"><li>Data analysis in R</li><li>Data visualization</li></ul>
+            <ul class="tags" aria-label="Project skills"><li>Data Analysis in R</li><li>Data Visualization</li></ul>
           </div>
         </article>
         <article class="project-card tone-gold" data-project
             data-theme="Food safety" data-skills="Technical writing|Evidence synthesis">
-          <div class="card-band"><span>Food safety</span><span>Undergraduate</span></div>
+          <div class="card-band"><span>Food Safety</span><span>Undergraduate</span></div>
           <div class="card-body">
-            <p class="artifact-type">Standard operating procedures manual</p>
-            <h2><a data-project-link href="community-kitchen-food-safety.html">Food safety at The Stop</a></h2>
+            <p class="artifact-type">Standard Operating Procedures Manual</p>
+            <h2><a data-project-link href="community-kitchen-food-safety.html">Food Safety at The Stop</a></h2>
             <p class="card-summary">Four standard operating procedures that turn food safety guidance into a practical reference for a community kitchen.</p>
-            <ul class="tags" aria-label="Project skills"><li>Technical writing</li><li>Evidence synthesis</li></ul>
+            <ul class="tags" aria-label="Project skills"><li>Technical Writing</li><li>Evidence Synthesis</li></ul>
           </div>
         </article>
         <article class="project-card tone-green" data-project
             data-theme="Food security" data-skills="Community assessment|Evidence synthesis|Health communication">
-          <div class="card-band"><span>Food security</span><span>Undergraduate</span></div>
+          <div class="card-band"><span>Food Security</span><span>Undergraduate</span></div>
           <div class="card-body">
-            <p class="artifact-type">Group presentation</p>
-            <h2><a data-project-link href="yemen-nutrition-crisis.html">Food insecurity in Yemen</a></h2>
+            <p class="artifact-type">Group Presentation</p>
+            <h2><a data-project-link href="yemen-nutrition-crisis.html">Food Insecurity in Yemen</a></h2>
             <p class="card-summary">A community nutrition assessment of how conflict, water scarcity, and disruptions to food imports affect household food access in Yemen.</p>
-            <ul class="tags" aria-label="Project skills"><li>Community assessment</li><li>Evidence synthesis</li><li>Health communication</li></ul>
+            <ul class="tags" aria-label="Project skills"><li>Community Assessment</li><li>Evidence Synthesis</li><li>Health Communication</li></ul>
           </div>
         </article>
       </div>
